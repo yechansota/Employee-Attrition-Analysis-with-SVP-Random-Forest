@@ -1,7 +1,7 @@
 # Employee Attrition Analysis  
 ### Using Support Vector Machine (SVM) & Random Forest
 
-This project analyzed data from **1,470** employees to build a predictive model that identifies the key drivers of attrition. The primary drivers identified are Overtime and specific Job Roles, with a notable pattern among early-career employees. With the statistical significant factors and produced a high-performing Random Forest model capable of predicting employee trunover. This will be helpful for HR management to retain talents and succession planning for each department
+This project analyzed data from **1,470** employees to build a predictive model that identifies the key drivers of attrition. The primary drivers identified are Overtime and specific Job Roles, with a notable pattern among early-career employees. Using the statistically significant factors, it produced a high-performing Random Forest model that predicts employee turnover. This can help HR managers retain talent and plan succession for each department.
 
 
 ---
@@ -116,3 +116,10 @@ explainer <- lime(TrainingData_scaled[, -ncol(TrainingData_scaled)], model_RF)
 explanation <- explain(ValidationData_scaled[1:5, -ncol(ValidationData_scaled)], explainer, n_labels = 1, n_features = 3)
 plot_features(explanation)
 
+## Data
+
+The script reads `Attrition_Prediction.csv`, which is not included in this repository. It is the IBM HR Analytics Employee Attrition & Performance sample dataset (1,470 employees), a fictional dataset created by IBM data scientists and originally published on the IBM Watson Analytics site. Place the file in the working directory before running the R script.
+
+## License
+
+The R code and write-up in this repository are released under the [MIT License](LICENSE). The dataset is IBM's sample data and is not covered by that license.
